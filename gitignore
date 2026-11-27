@@ -1,0 +1,6 @@
+chroma_db/
+database/
+*.csv
+.env
+__pycache__/
+.ipynb_checkpoints/
